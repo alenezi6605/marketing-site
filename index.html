@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[Company Name] — AI Built for Kuwait</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV
+  ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="/" class="nav__logo" aria-label="Home">
+        <div class="logo-mark">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="28" height="28" rx="6" fill="#C19B4D"/>
+            <path d="M8 20V8l6 8 6-8v12" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <span class="logo-name">[Company Name]</span>
+      </a>
+      <nav class="nav__links" aria-label="Main navigation">
+        <a href="#what-we-do">What We Do</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#who-its-for">Who It's For</a>
+        <a href="#team">Team</a>
+      </nav>
+      <div class="nav__cta">
+        <a href="#demo" class="btn btn--ghost btn--sm">Log In</a>
+        <a href="#demo" class="btn btn--primary btn--sm">Book a Demo</a>
+      </div>
+      <button class="nav__hamburger" aria-label="Open menu" id="hamburger">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="nav__mobile" id="mobileNav">
+    <a href="#what-we-do" class="mobile-link">What We Do</a>
+    <a href="#how-it-works" class="mobile-link">How It Works</a>
+    <a href="#who-its-for" class="mobile-link">Who It's For</a>
+    <a href="#team" class="mobile-link">Team</a>
+    <a href="#demo" class="btn btn--primary mobile-cta">Book a Demo</a>
+  </div>
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="hero__bg-grid" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <div class="hero__badge">
+          <span class="badge__dot"></span>
+          Now serving Kuwaiti businesses
+        </div>
+        <h1 class="hero__headline">
+          The AI partner your<br/>
+          business has been<br/>
+          <em class="headline-accent">waiting for.</em>
+        </h1>
+        <p class="hero__sub">
+          We build AI systems that think, speak, and operate like you do —
+          in authentic Kuwaiti dialect. Not foreign software. A local partner.
+        </p>
+        <div class="hero__actions">
+          <a href="#demo" class="btn btn--primary btn--lg">Book a Demo</a>
+          <a href="#what-we-do" class="btn btn--ghost btn--lg">See What We Build</a>
+        </div>
+        <div class="hero__social-proof">
+          <div class="proof__item">
+            <span class="proof__num">24/7</span>
+            <span class="proof__label">Always-on AI agents</span>
+          </div>
+          <div class="proof__divider"></div>
+          <div class="proof__item">
+            <span class="proof__num">100%</span>
+            <span class="proof__label">Kuwaiti dialect</span>
+          </div>
+          <div class="proof__divider"></div>
+          <div class="proof__item">
+            <span class="proof__num">0</span>
+            <span class="proof__label">Generic templates</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero visual — platform mockup -->
+      <div class="container hero__visual-wrap">
+        <div class="hero__visual">
+          <div class="platform-preview">
+            <div class="platform-preview__bar">
+              <span class="bar__dot bar__dot--red"></span>
+              <span class="bar__dot bar__dot--yellow"></span>
+              <span class="bar__dot bar__dot--green"></span>
+              <span class="bar__url">app.[company].kw / dashboard</span>
+            </div>
+            <div class="platform-preview__body">
+              <!-- Sidebar -->
+              <div class="preview-sidebar">
+                <div class="preview-sidebar__logo">
+                  <div class="sidebar-logo-mark"></div>
+                </div>
+                <nav class="preview-sidebar__nav">
+                  <div class="sidebar-nav-item sidebar-nav-item--active">
+                    <span class="sidebar-icon">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="1" y="1" width="5" height="5" rx="1" fill="currentColor"/><rect x="8" y="1" width="5" height="5" rx="1" fill="currentColor" opacity=".5"/><rect x="1" y="8" width="5" height="5" rx="1" fill="currentColor" opacity=".5"/><rect x="8" y="8" width="5" height="5" rx="1" fill="currentColor" opacity=".3"/></svg>
+                    </span>
+                    Dashboard
+                  </div>
+                  <div class="sidebar-nav-item">
+                    <span class="sidebar-icon">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M7 4v3l2 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </span>
+                    Agents
+                  </div>
+                  <div class="sidebar-nav-item">
+                    <span class="sidebar-icon">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 10h10M2 7h7M2 4h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                    </span>
+                    Conversations
+                  </div>
+                  <div class="sidebar-nav-item">
+                    <span class="sidebar-icon">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M7 1l1.5 4H13l-3.5 2.5L11 12 7 9.5 3 12l1.5-4.5L1 5h4.5L7 1z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+                    </span>
+                    Memory
+                  </div>
+                </nav>
+              </div>
+              <!-- Main content area -->
+              <div class="preview-main">
+                <div class="preview-main__header">
+                  <div class="preview-header-title">Agent Dashboard</div>
+                  <div class="preview-header-badge">
+                    <span class="status-dot"></span>
+                    3 agents active
+                  </div>
+                </div>
+                <div class="preview-main__stats">
+                  <div class="preview-stat">
+                    <div class="preview-stat__num">1,247</div>
+                    <div class="preview-stat__label">Messages today</div>
+                  </div>
+                  <div class="preview-stat">
+                    <div class="preview-stat__num">98.4%</div>
+                    <div class="preview-stat__label">Resolution rate</div>
+                  </div>
+                  <div class="preview-stat">
+                    <div class="preview-stat__num">4.2s</div>
+                    <div class="preview-stat__label">Avg response</div>
+                  </div>
+                </div>
+                <div class="preview-main__agents">
+                  <div class="preview-agent">
+                    <div class="agent-status agent-status--on"></div>
+                    <div class="agent-info">
+                      <div class="agent-name">Customer Service</div>
+                      <div class="agent-channel">WhatsApp · Kuwaiti dialect</div>
+                    </div>
+                    <div class="agent-count">342 msgs</div>
+                  </div>
+                  <div class="preview-agent">
+                    <div class="agent-status agent-status--on"></div>
+                    <div class="agent-info">
+                      <div class="agent-name">Sales Assistant</div>
+                      <div class="agent-channel">Website · Arabic + English</div>
+                    </div>
+                    <div class="agent-count">891 msgs</div>
+                  </div>
+                  <div class="preview-agent">
+                    <div class="agent-status agent-status--idle"></div>
+                    <div class="agent-info">
+                      <div class="agent-name">Order Tracker</div>
+                      <div class="agent-channel">SMS · Arabic</div>
+                    </div>
+                    <div class="agent-count">14 msgs</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Floating chat bubble -->
+          <div class="chat-bubble chat-bubble--inbound">
+            <div class="chat-bubble__avatar">ك</div>
+            <div class="chat-bubble__msg">وين أقدر أشوف حالة طلبي؟</div>
+          </div>
+          <div class="chat-bubble chat-bubble--outbound">
+            <div class="chat-bubble__msg">طلبك رقم 4821 عالطريق — يوصلك بكره إن شاء الله 🎉</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHAT WE DO
+    ============================================================ -->
+    <section class="section what-we-do" id="what-we-do">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">What We Do</div>
+          <h2 class="section-title">Everything your business needs.<br/>One intelligent platform.</h2>
+          <p class="section-sub">We design, build, and operate AI systems built specifically for Kuwaiti businesses. Not generic tools. Not translated software. Systems that understand your customers, your language, your market.</p>
+        </div>
+
+        <div class="offerings-grid">
+
+          <div class="offering-card offering-card--featured">
+            <div class="offering-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 2L2 7l10 5 10-5-10-5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M2 17l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                <path d="M2 12l10 5 10-5" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="offering-card__title">AI Agent Platform</h3>
+            <p class="offering-card__desc">Your own multi-tenant AI platform. Isolated agents, memory, credentials, and a live dashboard — all under your brand. Think of it as Salesforce, but for AI agents.</p>
+            <div class="offering-card__tags">
+              <span class="tag">Multi-tenant</span>
+              <span class="tag">Custom domain</span>
+              <span class="tag">Full isolation</span>
+            </div>
+          </div>
+
+          <div class="offering-card">
+            <div class="offering-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2v10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="offering-card__title">Conversational AI</h3>
+            <p class="offering-card__desc">WhatsApp bots, website chat, and customer service agents that speak authentic Kuwaiti dialect. Your customers feel heard. No awkward MSA. No foreign accents in text.</p>
+            <div class="offering-card__tags">
+              <span class="tag">Kuwaiti dialect</span>
+              <span class="tag">WhatsApp</span>
+              <span class="tag">RAG-powered</span>
+            </div>
+          </div>
+
+          <div class="offering-card">
+            <div class="offering-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 20h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="offering-card__title">Business Automation</h3>
+            <p class="offering-card__desc">Automate the repetitive work. Order tracking, appointment booking, invoice generation, follow-ups. Reduce headcount dependency and run tighter operations.</p>
+            <div class="offering-card__tags">
+              <span class="tag">Workflows</span>
+              <span class="tag">Integrations</span>
+              <span class="tag">Custom logic</span>
+            </div>
+          </div>
+
+          <div class="offering-card">
+            <div class="offering-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="9" cy="7" r="4" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M23 21v-2a4 4 0 00-3-3.87" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M16 3.13a4 4 0 010 7.75" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="offering-card__title">AI Dev Team on Subscription</h3>
+            <p class="offering-card__desc">Get a full AI developer agent team for a monthly subscription. 24/7 availability. No hiring, no onboarding, no sick days. Ship faster than your competitors.</p>
+            <div class="offering-card__tags">
+              <span class="tag">Always-on</span>
+              <span class="tag">Subscription</span>
+              <span class="tag">Full stack</span>
+            </div>
+          </div>
+
+          <div class="offering-card">
+            <div class="offering-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="offering-card__title">AI Personal Assistant</h3>
+            <p class="offering-card__desc">Your own private JARVIS. For executives, professionals, and business owners who want a personalized AI that knows their preferences, schedule, and working style.</p>
+            <div class="offering-card__tags">
+              <span class="tag">Personalized</span>
+              <span class="tag">Executive-grade</span>
+              <span class="tag">Private</span>
+            </div>
+          </div>
+
+          <div class="offering-card">
+            <div class="offering-card__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.8"/>
+                <path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="offering-card__title">AI Consulting</h3>
+            <p class="offering-card__desc">Don't know where to start? We map your business, identify the highest-ROI opportunities, and build a clear AI roadmap. No jargon. Just practical results.</p>
+            <div class="offering-card__tags">
+              <span class="tag">Strategy</span>
+              <span class="tag">Roadmap</span>
+              <span class="tag">ROI-focused</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         HOW IT WORKS
+    ============================================================ -->
+    <section class="section how-it-works" id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">How It Works</div>
+          <h2 class="section-title">From zero to running AI<br/>in three steps.</h2>
+          <p class="section-sub">We handle the complexity. You get the results.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step">
+            <div class="step__number">01</div>
+            <div class="step__connector" aria-hidden="true"></div>
+            <div class="step__body">
+              <h3 class="step__title">We map your business</h3>
+              <p class="step__desc">A focused session where we understand your operations, your customers, and your biggest time drains. We identify exactly where AI will move the needle for you — not where it's trendy, where it works.</p>
+              <ul class="step__points">
+                <li>Business process audit</li>
+                <li>Customer journey mapping</li>
+                <li>ROI opportunity scoring</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step__number">02</div>
+            <div class="step__connector" aria-hidden="true"></div>
+            <div class="step__body">
+              <h3 class="step__title">We build and deploy</h3>
+              <p class="step__desc">Our AI agent team builds your system end-to-end. Custom agents, integrations, memory, dialects, workflows — configured for your business specifically. You see it working before we call it done.</p>
+              <ul class="step__points">
+                <li>Custom agent development</li>
+                <li>System integrations</li>
+                <li>Testing and refinement</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="step">
+            <div class="step__number">03</div>
+            <div class="step__body">
+              <h3 class="step__title">You run — we optimize</h3>
+              <p class="step__desc">Your AI agents go live. You get a real-time dashboard. We monitor, iterate, and expand as your needs grow. This is a partnership, not a one-time project. We're invested in your results.</p>
+              <ul class="step__points">
+                <li>Live dashboard and analytics</li>
+                <li>Ongoing optimization</li>
+                <li>Continuous expansion</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHO IT'S FOR
+    ============================================================ -->
+    <section class="section who-its-for" id="who-its-for">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">Who It's For</div>
+          <h2 class="section-title">Built for every business<br/>that serves Kuwait.</h2>
+          <p class="section-sub">If your customers are Kuwaiti, your AI should speak their language. We serve businesses across every sector.</p>
+        </div>
+
+        <div class="verticals-grid">
+
+          <div class="vertical-card">
+            <div class="vertical-card__icon">🏪</div>
+            <h3 class="vertical-card__title">Retail & E-commerce</h3>
+            <p class="vertical-card__desc">Order tracking, product discovery, returns — handled automatically. Let your customers get answers at 2am without waking your team.</p>
+          </div>
+
+          <div class="vertical-card">
+            <div class="vertical-card__icon">🍽️</div>
+            <h3 class="vertical-card__title">F&B</h3>
+            <p class="vertical-card__desc">Reservations, menu inquiries, delivery updates, special requests. Your restaurant, café, or cloud kitchen — always responsive.</p>
+          </div>
+
+          <div class="vertical-card">
+            <div class="vertical-card__icon">🏠</div>
+            <h3 class="vertical-card__title">Real Estate</h3>
+            <p class="vertical-card__desc">Qualify leads 24/7, answer property questions, schedule viewings. Convert website visitors into serious buyers automatically.</p>
+          </div>
+
+          <div class="vertical-card">
+            <div class="vertical-card__icon">🏥</div>
+            <h3 class="vertical-card__title">Clinics & Healthcare</h3>
+            <p class="vertical-card__desc">Appointment booking, reminders, pre-visit instructions, FAQ. Reduce no-shows and free your front desk for what matters.</p>
+          </div>
+
+          <div class="vertical-card">
+            <div class="vertical-card__icon">🏢</div>
+            <h3 class="vertical-card__title">SMBs & Family Businesses</h3>
+            <p class="vertical-card__desc">You run the business, we handle the AI. From your first chatbot to a full operational system — we scale with you.</p>
+          </div>
+
+          <div class="vertical-card">
+            <div class="vertical-card__icon">🏦</div>
+            <h3 class="vertical-card__title">Enterprise & Mid-market</h3>
+            <p class="vertical-card__desc">Complex workflows, multi-department agents, deep integrations, compliance-aware systems. We handle scale without compromising control.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WHY US
+    ============================================================ -->
+    <section class="section why-us" id="why-us">
+      <div class="container">
+        <div class="why-us__inner">
+          <div class="why-us__left">
+            <div class="section-label">Why Us</div>
+            <h2 class="section-title">The difference is clear<br/>the moment you see it.</h2>
+            <p class="section-sub">Other AI tools are built for a global market and localized poorly. We built from Kuwait, for Kuwait — and the quality shows.</p>
+            <a href="#demo" class="btn btn--primary btn--lg">Book a Demo</a>
+          </div>
+          <div class="why-us__right">
+            <div class="differentiator">
+              <div class="differentiator__icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 1l2.5 6.5H19l-5.5 4 2 6.5L10 14l-5.5 4 2-6.5L1 7.5h6.5L10 1z" fill="currentColor"/></svg>
+              </div>
+              <div class="differentiator__body">
+                <h4>Authentic Kuwaiti Dialect</h4>
+                <p>Not Modern Standard Arabic. Not Gulf Arabic. Authentic Kuwaiti — the dialect your customers speak at home, at the diwaniya, with family. Your AI feels like a local.</p>
+              </div>
+            </div>
+            <div class="differentiator">
+              <div class="differentiator__icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="1" y="1" width="18" height="18" rx="4" stroke="currentColor" stroke-width="1.5"/><path d="M6 10l3 3 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div class="differentiator__body">
+                <h4>Multi-tenant, Fully Isolated</h4>
+                <p>Your agents, your memory, your data. Each client gets a completely isolated environment. Nothing leaks. Nothing is shared. Your business information stays yours.</p>
+              </div>
+            </div>
+            <div class="differentiator">
+              <div class="differentiator__icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M10 6v4l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div class="differentiator__body">
+                <h4>Always-On, Never Tired</h4>
+                <p>Your AI agents work every second of every day. No holidays, no sick leave, no turnover. Consistent quality around the clock, at a fraction of the cost of headcount.</p>
+              </div>
+            </div>
+            <div class="differentiator">
+              <div class="differentiator__icon">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M4 6h8M4 14h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              </div>
+              <div class="differentiator__body">
+                <h4>Premium Partner, Not a Vendor</h4>
+                <p>We don't sell you a login and walk away. We embed ourselves in your operations, iterate with you, and measure our success by your business outcomes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TEAM
+    ============================================================ -->
+    <section class="section team" id="team">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-label">The Team</div>
+          <h2 class="section-title">Meet your AI team.</h2>
+          <p class="section-sub">Purpose-built agents, each a specialist in their domain. Together, they operate as a unified, always-on team — dedicated to your business.</p>
+        </div>
+
+        <div class="team-grid">
+
+          <div class="team-card team-card--cto">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/jumma.png"
+                alt="Jumma — CTO"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>J</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Jumma</div>
+              <div class="team-card__role">Chief Technology Officer</div>
+              <p class="team-card__bio">Leads architecture, coordinates all agents, and owns the technical vision. The mind behind the platform.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/fahad.png"
+                alt="Fahad — Backend"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>F</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Fahad</div>
+              <div class="team-card__role">Backend Engineer</div>
+              <p class="team-card__bio">Builds and maintains all server-side infrastructure, APIs, and integrations.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/reem.png"
+                alt="Reem — Frontend"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>R</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Reem</div>
+              <div class="team-card__role">Frontend Engineer</div>
+              <p class="team-card__bio">Crafts every interface clients interact with — fast, accessible, and beautiful.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/ghadeer.png"
+                alt="Ghadeer — Design"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>G</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Ghadeer</div>
+              <div class="team-card__role">UI/UX Designer</div>
+              <p class="team-card__bio">Designs experiences that feel inevitable. Every pixel serves a purpose.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/sultan.png"
+                alt="Sultan — QA"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>S</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Sultan</div>
+              <div class="team-card__role">QA Engineer</div>
+              <p class="team-card__bio">Nothing ships broken. Sultan ensures reliability and quality at every release.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/mubarak.png"
+                alt="Mubarak — Security"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>M</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Mubarak</div>
+              <div class="team-card__role">Security Engineer</div>
+              <p class="team-card__bio">Owns the security posture across all systems — your data stays protected.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/khaled.png"
+                alt="Khaled — DevOps"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>K</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Khaled</div>
+              <div class="team-card__role">DevOps Engineer</div>
+              <p class="team-card__bio">Keeps the infrastructure running at 99.9% uptime. Invisible when things work. Invaluable when they don't.</p>
+            </div>
+          </div>
+
+          <div class="team-card">
+            <div class="team-card__img-wrap">
+              <img
+                src="https://res.cloudinary.com/ddqoe0auo/image/upload/team-profiles/lulwa.png"
+                alt="Lulwa — E-commerce"
+                class="team-card__img"
+                loading="lazy"
+                onerror="this.parentNode.innerHTML='<div class=\'team-card__img-fallback\'>L</div>'"
+              />
+            </div>
+            <div class="team-card__body">
+              <div class="team-card__name">Lulwa</div>
+              <div class="team-card__role">E-commerce Specialist</div>
+              <p class="team-card__bio">Deep expertise in Kuwaiti e-commerce — integrations, flows, and conversion optimization.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOK A DEMO / CTA
+    ============================================================ -->
+    <section class="section demo-cta" id="demo">
+      <div class="container">
+        <div class="demo-cta__inner">
+          <div class="demo-cta__left">
+            <div class="section-label">Book a Demo</div>
+            <h2 class="demo-cta__title">See what AI can do for your business.</h2>
+            <p class="demo-cta__sub">30 minutes. No slides. We'll show you a live demo built specifically for your industry — and tell you exactly what we'd build for you.</p>
+            <div class="demo-cta__features">
+              <div class="demo-feature">
+                <svg class="demo-feature__icon" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#C19B4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Live demo for your industry
+              </div>
+              <div class="demo-feature">
+                <svg class="demo-feature__icon" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#C19B4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Custom AI roadmap for your business
+              </div>
+              <div class="demo-feature">
+                <svg class="demo-feature__icon" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8l3 3 7-7" stroke="#C19B4D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                No commitment required
+              </div>
+            </div>
+          </div>
+          <div class="demo-cta__right">
+            <form class="demo-form" id="demoForm" novalidate>
+              <div class="form-row form-row--two">
+                <div class="form-field">
+                  <label class="form-label" for="firstName">First name</label>
+                  <input class="form-input" type="text" id="firstName" name="firstName" placeholder="Ahmed" autocomplete="given-name" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="lastName">Last name</label>
+                  <input class="form-input" type="text" id="lastName" name="lastName" placeholder="Al-Rashidi" autocomplete="family-name" />
+                </div>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="business">Business name</label>
+                <input class="form-input" type="text" id="business" name="business" placeholder="Your company or brand" />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="phone">WhatsApp number</label>
+                <input class="form-input" type="tel" id="phone" name="phone" placeholder="+965 XXXX XXXX" autocomplete="tel" />
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="industry">Industry</label>
+                <select class="form-input form-select" id="industry" name="industry">
+                  <option value="" disabled selected>Select your industry</option>
+                  <option>Retail & E-commerce</option>
+                  <option>F&B / Restaurant</option>
+                  <option>Real Estate</option>
+                  <option>Clinic / Healthcare</option>
+                  <option>Logistics</option>
+                  <option>Finance</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                Request Demo
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </button>
+              <p class="form-disclaimer">We'll reach out on WhatsApp within 24 hours to confirm your demo slot.</p>
+            </form>
+            <div class="demo-form-success" id="formSuccess" hidden>
+              <div class="success-icon">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="15" stroke="#C19B4D" stroke-width="2"/><path d="M10 16l4.5 4.5L22 11" stroke="#C19B4D" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Request received.</h3>
+              <p>We'll reach out on WhatsApp within 24 hours. شكراً.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="/" class="nav__logo" aria-label="Home">
+            <div class="logo-mark">
+              <svg width="24" height="24" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="6" fill="#C19B4D"/><path d="M8 20V8l6 8 6-8v12" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="logo-name">[Company Name]</span>
+          </a>
+          <p class="footer__tagline">AI built for Kuwait.<br/>Premium. Local. Always-on.</p>
+        </div>
+        <div class="footer__links">
+          <div class="footer-col">
+            <div class="footer-col__label">Platform</div>
+            <a href="#what-we-do" class="footer-link">AI Agent Platform</a>
+            <a href="#what-we-do" class="footer-link">Conversational AI</a>
+            <a href="#what-we-do" class="footer-link">Business Automation</a>
+            <a href="#what-we-do" class="footer-link">AI Dev Team</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col__label">Company</div>
+            <a href="#team" class="footer-link">Team</a>
+            <a href="#who-its-for" class="footer-link">Industries</a>
+            <a href="#demo" class="footer-link">Book a Demo</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col__label">Contact</div>
+            <a href="https://wa.me/965XXXXXXXX" class="footer-link" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:hello@company.kw" class="footer-link">hello@company.kw</a>
+            <span class="footer-link footer-link--static">Kuwait City, Kuwait</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span class="footer__copy">&copy; 2025 [Company Name]. All rights reserved.</span>
+        <div class="footer__legal">
+          <a href="/privacy" class="footer-legal-link">Privacy Policy</a>
+          <a href="/terms" class="footer-legal-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
